@@ -1,0 +1,7 @@
+streamlit
+youtube-transcript-api==0.6.3
+google-generativeai
+chromadb
+python-dotenv
+yt-dlp
+sentence-transformers
